@@ -94,7 +94,14 @@ canvas#confetti { position:fixed; top:0; left:0; pointer-events:none; z-index:99
   border:1px solid rgba(217,164,65,0.3);
   border-radius:20px;
 }
-.hero h1 { font-family:'Orbitron',sans-serif; font-size:clamp(1.5rem,5vw,2.4rem); font-weight:900; color:var(--primary); letter-spacing:2px; text-shadow:0 0 24px var(--glow); }
+.hero h1 {
+  font-family:'Orbitron',sans-serif;
+  font-size:clamp(1.5rem,5vw,2.4rem);
+  font-weight:900;
+  color:#FFFFFF;
+  letter-spacing:2px;
+  text-shadow:0 2px 12px rgba(0,0,0,0.25);
+}
 .hero p { color:var(--muted); margin-top:8px; font-weight:300; }
 .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:22px; }
 .stat { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:14px; text-align:center; }
